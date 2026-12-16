@@ -3,7 +3,7 @@
 
 package:
   name: r-glmnetutils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 01545e89c8411422895b889fa97e73bce1df8eb512358228c3b12f23533c0066
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
